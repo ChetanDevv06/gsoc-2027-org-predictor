@@ -1,0 +1,44 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.uv/
+
+# IDE & editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Raw & processed datasets (large JSON / CSV / parquet files)
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.json
+!package.json
+!package-lock.json
+
+# Model artifacts, embeddings & vector DBs
+models/
+*.pkl
+*.joblib
+*.bin
+*.pt
+*.onnx
+chroma_db/
+.cache/
+huggingface/
+
+# Logs, notebooks & temp files
+*.log
+.ipynb_checkpoints/
+tmp/
+temp/
